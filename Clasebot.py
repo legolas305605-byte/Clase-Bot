@@ -31,4 +31,4 @@ async def repeat(ctx, r:int, *, message:str):
 async def suma(ctx, n1: int, n2: int):
     await ctx.send(f'La suma de {n1} y {n2} es {n1 + n2}')
 
-bot.run("0")                       
+bot.run("0") #Ponga aquí el toque de su propio bot                       
